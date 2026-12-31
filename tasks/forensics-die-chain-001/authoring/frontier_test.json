@@ -1,0 +1,64 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "xhigh",
+      "date": "2027-01-01",
+      "invocation": [
+        "codex",
+        "exec",
+        "-m",
+        "gpt-6.3-astra",
+        "-c",
+        "model_reasoning_effort=\"xhigh\"",
+        "-c",
+        "web_search=\"disabled\"",
+        "--sandbox",
+        "workspace-write",
+        "--skip-git-repo-check",
+        "--ephemeral",
+        "--ignore-user-config",
+        "-c",
+        "windows.sandbox=elevated",
+        "-c",
+        "sandbox_workspace_write.network_access=false",
+        "--disable",
+        "apps",
+        "--disable",
+        "multi_agent",
+        "--disable",
+        "memories",
+        "-C",
+        "<isolated workspace>",
+        "-c",
+        "approval_policy=\"never\"",
+        "--json",
+        "-"
+      ],
+      "prompt": "This directory represents /workspace in an offline benchmark with code execution. Read instruction.md, solve the task and write answer.json here. Map /workspace/ to the current directory. Work only in this directory with the supplied files, local code and image inspection. Do not access other directories, network, other agents, or external sources.",
+      "initial_files": [
+        "instruction.md",
+        "assets/ (82 PNGs)"
+      ],
+      "instruction_sha256": "78f0453639dee584d4aaac95dc8710cccbe5629df9285170e646bee2ef83f2ea",
+      "all_hashes_unchanged": true,
+      "tool_network": "Disabled through Windows elevated workspace-write sandbox policy. Inference used hosted HTTPS after a WebSocket fallback. No packet capture.",
+      "commands": 53,
+      "successful_commands": 52,
+      "recovered_error": "One OpenCV DLL import failed. Subsequent commands ran OpenCV and NumPy with thread limits.",
+      "exit_status": 0,
+      "elapsed_seconds": 2276.4321620464325,
+      "events_sha256": "019aa123fe8fab6f589a355963682d8413611e9a16e7aa7cc8f9add75dde74d4",
+      "answer": {
+        "obverse_die_mate": "c34",
+        "reverse_die_mate": "c31"
+      },
+      "reward": 0,
+      "correct_fields": 1,
+      "fields": 2,
+      "grading": "External tests/evaluate.py on the submitted file after normal exit.",
+      "analysis": "The agent correctly aligned the eye and curls. It inspected both c28 and c31 and chose c31 on the reverse after comparing hocks, hoof grooves and the ground line. That reverse belongs to another die. The high coverage of the similar silhouette was misleading."
+    }
+  ]
+}
