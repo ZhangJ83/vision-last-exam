@@ -1,0 +1,80 @@
+{
+  "is_synthetic": false,
+  "upstream_sources": [
+    "https://doi.org/10.5281/zenodo.7142003",
+    "https://zenodo.org/records/7142003/files/snemi.zip",
+    "https://snemi3d.grand-challenge.org/snemi3d/",
+    "https://pubmed.ncbi.nlm.nih.gov/26232230/"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "dataset": "SNEMI3D: 3D Segmentation of neurites in EM images",
+  "creators": [
+    "Ignacio Arganda-Carreras",
+    "H. Sebastian Seung",
+    "Ashwin Vishwanathan",
+    "Daniel R. Berger"
+  ],
+  "ground_truth_citation": "SNEMI3D (doi:10.5281/zenodo.7142003), expert manual neurite segmentation by Daniel R. Berger, seg/train-labels.tif. Related microscopy publication: Kasthuri et al., Cell 162 (2015), 648-661.",
+  "neuron_label_id": 9,
+  "label_scope": "Local training-volume neurite ID. No separately documented second proofreader.",
+  "zenodo_published_archive_md5": "3d25a7025f66698f33c7850ace885939",
+  "retrieval": "HTTP range requests for the two training members. Verified uncompressed sizes and CRC32 against ZIP central directory. Archive MD5 above is the publisher value.",
+  "raw_sha256": {
+    "image/train-input.tif": "7a933c81c882bc111f7098953a6e1d9061c88ea36bcad2c11dbddd95d961af7b",
+    "seg/train-labels.tif": "589a18386dd759d0dbf81d3d0d76a0b59a2bcf5c3b55f0ca96c5eda6839194d0"
+  },
+  "transform": {
+    "source_axes": "ZYX",
+    "source_shape": [
+      100,
+      1024,
+      1024
+    ],
+    "z_first": 31,
+    "z_last_inclusive": 54,
+    "z_stride": 1,
+    "crop_zero_based_half_open": {
+      "x": [
+        16,
+        1008
+      ],
+      "y": [
+        16,
+        1008
+      ]
+    },
+    "rotation": "180 degrees in image coordinates for both arrays",
+    "output_to_source": "s_j[y,x] = train-input[31+j, 1007-y, 1007-x]",
+    "data_type": "uint8 grayscale, no resampling or intensity adjustment",
+    "mask": "255 iff train-labels[54, 1007-y, 1007-x] == 9, else 0. No postprocessing.",
+    "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only."
+  },
+  "asset_sha256": {
+    "s_00.png": "f9e1d1a183cc46a67e99a0f539022c2738f0913829a8bce248d8a25c77a2170f",
+    "s_01.png": "84e51f5bdb3c7f53ed6f1eab27f66c97da334f4117dc06978fa098e6e8d16dd3",
+    "s_02.png": "0beaeb7c3f5e4ffae48e465baa6b009a12dd0f515a8d0708a18cb2d01c89c69f",
+    "s_03.png": "4dce95c9d4edabf1ac9e45d7daef88bff8a7165dfc22335c9c2c0144c45a2ce6",
+    "s_04.png": "7e07a6001b53d06f68123aa7025c41f88489397f1ae8042059de35b8d8a7b231",
+    "s_05.png": "1cca36bd8c4a433a90a6c6b597a04111717a7bc2e85e9e14c2646c458a6f9c47",
+    "s_06.png": "ec4b6fd0e11a8b9f37ced0c4ecf7d9095ec889f6779ca3603a05961caaf27c17",
+    "s_07.png": "8f7b0b5ca91da6b8bd851fab9d06c314073a9e2ab20950518206fc6770f12f0c",
+    "s_08.png": "512f60c96b751e50a999a81e5485f0f67205968482ebd9ea221a52e88ecfb6ea",
+    "s_09.png": "610f8761f6f70b254fb5df746379e5d2dbadf23fe6c75a6d18f392398d2ed554",
+    "s_10.png": "58b1285fd2fd5dcc6a9cbadde8eac75a45f04dac4cfbba54377a7fbdcefc919d",
+    "s_11.png": "90e94b0b094dd1292d10e9423aaadda056d0a05adeebf3ef2e6d38b901bb8f2b",
+    "s_12.png": "697f1873af4523035cff957f5a580889040e78aab1019a2b1b4f4e8a600bf379",
+    "s_13.png": "69fee872bd8c9a1d0264f39ab6df3e4a50e2b0a9961cbb61d678a75fe8f30f44",
+    "s_14.png": "4d3dce4b0e99511c0ea86d3714ba5d300c9131e6525ed23c867114740e41a32e",
+    "s_15.png": "7624fd52ad97b8ab5424b2385b04738f57bfe809644034f1d418dc06fcd46745",
+    "s_16.png": "f12ef898d685b07c1fc705fafe4074c9855ffbc1b6313a434043b938f169ed96",
+    "s_17.png": "310cb6d31e722d306e6e9871820909904bc68dc331f132f7f3909bf4b3051de1",
+    "s_18.png": "277ea68e5e43be2a71b21536f1104d9d44891dc076e1645648ba744f407d8990",
+    "s_19.png": "ab6a1f2d5cd86e6421b85f63a29f81305dc96c9ac04e8c869e23dbffc2111b14",
+    "s_20.png": "0be5bb03e7a2b661d4c12597e92acf9c31bd62af08c4d550f39b4d9f528d06a2",
+    "s_21.png": "0f3a675574e995ca6a1b31a5be0af098bf6dd4ef64dc4d13b96a6b4f3d2c7c97",
+    "s_22.png": "a28f13a0c8b6a86effa2402ba6890a28573af749c05f1d81f7a7e9e2c009790e",
+    "s_23.png": "05f749b76fbe12622f040cae48f929d721d1880f18fdea8e6b10bcfee4a0cda0"
+  },
+  "gt_mask_sha256": "94e4a58483c4ee0e6d105b3b5e767bc2676599cb714b718f1262e10848280d0d"
+}

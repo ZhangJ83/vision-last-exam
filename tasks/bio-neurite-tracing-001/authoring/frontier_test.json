@@ -1,0 +1,787 @@
+{
+  "runner": "Windows Codex CLI 0.177.1, ephemeral local workspace with Python, PowerShell and image tools",
+  "requested_model": "gpt-6.3-astra",
+  "model_reasoning_effort": "xhigh",
+  "web_search": "disabled",
+  "sandbox_workspace_write_network_access": false,
+  "command": [
+    "codex",
+    "exec",
+    "-m",
+    "gpt-6.3-astra",
+    "-c",
+    "model_reasoning_effort=xhigh",
+    "-c",
+    "web_search=disabled",
+    "-s",
+    "workspace-write",
+    "--ephemeral",
+    "--skip-git-repo-check",
+    "-c",
+    "sandbox_workspace_write.network_access=false",
+    "--disable",
+    "apps",
+    "--disable",
+    "multi_agent",
+    "--disable",
+    "memories",
+    "-c",
+    "mcp_servers.cua_repl.enabled=false",
+    "-c",
+    "mcp_servers.node_repl.enabled=false",
+    "-c",
+    "mcp_servers.taobao-procurement.enabled=false",
+    "--json"
+  ],
+  "prompt": "This is an offline benchmark with local Python and shell tools. Treat the current directory as /workspace. Read instruction.md here, solve it from the supplied files and write answer.json here. Do not access anything outside this task, use the network or search the web. You may use installed Python libraries.",
+  "start": "2026-12-31T22:26:29+08:00",
+  "end": "2026-12-31T22:56:21+08:00",
+  "inputs": "Only instruction.md and assets/ (24 PNGs) in a new working directory. All 25 hashes checked against the task before recording the result.",
+  "instruction_sha256": "b2e418e2d68189704437a44c990cb233da2b85c7c39620e94525f142e487b1e6",
+  "asset_hashes": "provenance.json#asset_sha256",
+  "isolation": "Web search and sandbox tool networking disabled. No network commands by the solver. Model inference used HTTPS after WebSocket retries. Host inference and startup traffic are outside the solver sandbox.",
+  "completed_shell_commands": 61,
+  "shell_exit_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "cli_exit_code": 0,
+  "answer": {
+    "end_xy": [
+      402,
+      765
+    ]
+  },
+  "answer_sha256": "52eac8201c2c89f92a9d737075f4e24113b2bb57600c0508dc091c4e118e284b",
+  "verifier": {
+    "reward": 0
+  },
+  "nearest_foreground_pixel_xy": [
+    638,
+    642
+  ],
+  "euclidean_distance_to_mask_px": 266.1297,
+  "analysis": "The response is a valid integer pair. It is 266.13 px from the nearest accepted pixel. The score measures endpoint localization only. The trace does not uniquely establish the section of any tracking error.",
+  "local_trace_sha256": "dca6fd94d64e4d2ebf7b3b04c9aa5b36dac5b0342885a26ecad68c68f1977240",
+  "trace_note": "Raw JSONL retained outside the task because it contains machine-specific paths and intermediate tool output.",
+  "excluded_launches": [
+    {
+      "start": "2026-12-31T19:29:29+08:00",
+      "end": "2026-12-31T19:31:23+08:00",
+      "reason": "Stopped before submission after Windows ACLs prevented the image viewer from opening its generated crops. No reward assigned. Repeated in a clean user-profile directory.",
+      "reward": null
+    },
+    {
+      "label": 356,
+      "start": "2026-12-31T19:57:35+08:00",
+      "end": "2026-12-31T19:58:28+08:00",
+      "reason": "Stopped before submission. Local NCC on this candidate had already succeeded with [444,217].",
+      "reward": null
+    }
+  ],
+  "previous_completed_runs": [
+    {
+      "start": "2026-12-31T19:31:23+08:00",
+      "end": "2026-12-31T19:52:26+08:00",
+      "instruction_sha256": "97c301e879508c862d7d8210c9185554629311a3eda9cba247dffac7fa8a9a58",
+      "answer": {
+        "end_xy": [
+          683,
+          569
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "084a0fe60a04295c2f2343df32f252c40943647bc3071f1f689348a88b3cdee7",
+      "label": 198,
+      "anchor_xy": [
+        440,
+        547
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 4,
+        "z_last_inclusive": 27,
+        "z_stride": 1,
+        "crop_zero_based_half_open": {
+          "x": [
+            24,
+            984
+          ],
+          "y": [
+            18,
+            978
+          ]
+        },
+        "rotation": "90 degrees counterclockwise in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[4+j,18+x,983-y]",
+        "data_type": "uint8 grayscale, no resampling or intensity adjustment",
+        "mask": "255 iff train-labels[27,18+x,983-y] == 198, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only."
+      },
+      "gt_mask_sha256": "af96db23c3215c429b6675ea09789dcd156d8e287ea8c4ea234ede75e5fc762e"
+    },
+    {
+      "start": "2026-12-31T19:52:02+08:00",
+      "end": "2026-12-31T19:56:16+08:00",
+      "instruction_sha256": "aa219aab5558ec00ae94cdc8e51ca6cf10f6bba00d627e8765e6a8b59e2209da",
+      "answer": {
+        "end_xy": [
+          583,
+          655
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "5c3a2581bbab12d428a912137149c0826a9fd6139c08741181825c1d55d25597",
+      "label": 158,
+      "anchor_xy": [
+        563,
+        928
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 43,
+        "z_last_inclusive": 20,
+        "z_stride": -1,
+        "crop_zero_based_half_open": {
+          "x": [
+            4,
+            996
+          ],
+          "y": [
+            18,
+            1010
+          ]
+        },
+        "rotation": "90 degrees counterclockwise in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[43-j,18+x,995-y]",
+        "data_type": "uint8 grayscale, no resampling or intensity adjustment",
+        "mask": "255 iff train-labels[20,18+x,995-y] == 158, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only."
+      },
+      "gt_mask_sha256": "cf7768af8a800dd74bdb3eda977336cd8d08e5af8f3131254a9100e3e9ce979c"
+    },
+    {
+      "start": "2026-12-31T19:58:49+08:00",
+      "end": "2026-12-31T20:09:37+08:00",
+      "instruction_sha256": "796d9356f3dad0f2f6ecb23df5da291596c5e23f1ddca2d877deb478c573435f",
+      "answer": {
+        "end_xy": [
+          200,
+          384
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "f0c04688d3aef44516963192ca11e121168d3a0214ffd043114f36e7d7f2ef50",
+      "label": 249,
+      "anchor_xy": [
+        323,
+        476
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 30,
+        "z_last_inclusive": 53,
+        "z_stride": 1,
+        "crop_zero_based_half_open": {
+          "x": [
+            4,
+            996
+          ],
+          "y": [
+            18,
+            1010
+          ]
+        },
+        "rotation": "180 degrees in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[30+j,1009-y,995-x]",
+        "data_type": "uint8 grayscale, no resampling or intensity adjustment",
+        "mask": "255 iff train-labels[53,1009-y,995-x] == 249, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only."
+      },
+      "gt_mask_sha256": "c633d1c2cc2893f11c5e297c0e45ccd10eb1c5767d37db54c7e2926746cba6f3"
+    },
+    {
+      "start": "2026-12-31T20:07:24+08:00",
+      "end": "2026-12-31T20:22:16+08:00",
+      "instruction_sha256": "ec713e300c7eb733f181e7236e8c2957dfc4778c6d6ee1a3c79d380edfb4f9f7",
+      "answer": {
+        "end_xy": [
+          888,
+          207
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "ed032177fe53313924de3acd7b384882b6e5b13ebd2d9d9d153d5a431be50a46",
+      "label": 156,
+      "anchor_xy": [
+        610,
+        201
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 26,
+        "z_last_inclusive": 49,
+        "z_stride": 1,
+        "crop_zero_based_half_open": {
+          "x": [
+            4,
+            996
+          ],
+          "y": [
+            18,
+            1010
+          ]
+        },
+        "rotation": "180 degrees in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[26+j,1009-y,995-x]",
+        "data_type": "uint8 grayscale, no resampling or intensity adjustment",
+        "mask": "255 iff train-labels[49,1009-y,995-x] == 156, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only."
+      },
+      "gt_mask_sha256": "2dd6cbafe211f1743d1d31881ce0d5402842f3139df5110d395b19a3fe2b2498"
+    },
+    {
+      "start": "2026-12-31T20:23:09+08:00",
+      "end": "2026-12-31T20:43:25+08:00",
+      "instruction_sha256": "892e51b9aeed1e27d5d13f7d67b81b7cbdbfcd59370ac2ed83a6b469854af4df",
+      "answer": {
+        "end_xy": [
+          414,
+          279
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "d0651d1abc6cca7ebbaee61e83308e4d5b013ba30bec1f0c904b0ca1d947fa07",
+      "label": 56,
+      "anchor_xy": [
+        259,
+        276
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 63,
+        "z_last_inclusive": 86,
+        "z_stride": 1,
+        "crop_zero_based_half_open": {
+          "x": [
+            4,
+            996
+          ],
+          "y": [
+            18,
+            1010
+          ]
+        },
+        "rotation": "180 degrees in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[63+j,1009-y,995-x]",
+        "data_type": "uint8 grayscale, no resampling or intensity adjustment",
+        "mask": "255 iff train-labels[86,1009-y,995-x] == 56, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only."
+      },
+      "gt_mask_sha256": "b03f4f50c271043843c0d7d9a2d85997e84f89035cd4893c71219adb336788f8"
+    },
+    {
+      "start": "2026-12-31T20:43:45+08:00",
+      "end": "2026-12-31T20:52:25+08:00",
+      "instruction_sha256": "583b7bc569c7d40d2f74195561c04711eed00807f3dca2dc9cdc6f778e49ecf7",
+      "answer": {
+        "end_xy": [
+          333,
+          293
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "0102d054f1b46f894d9fc829fbd095d2f1d6ba523bd0d0e506742cbad2ea21ca",
+      "label": 233,
+      "anchor_xy": [
+        167,
+        38
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 19,
+        "z_last_inclusive": 42,
+        "z_stride": 1,
+        "crop_zero_based_half_open": {
+          "x": [
+            4,
+            996
+          ],
+          "y": [
+            18,
+            1010
+          ]
+        },
+        "rotation": "180 degrees in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[19+j,1009-y,995-x]",
+        "data_type": "uint8 grayscale, no resampling or intensity adjustment",
+        "mask": "255 iff train-labels[42,1009-y,995-x] == 233, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only."
+      },
+      "gt_mask_sha256": "432cdb7dcb4c118c7987aa80ba10c673d79a848746c88649a3a079e0d505d4ff"
+    },
+    {
+      "start": "2026-12-31T20:51:40+08:00",
+      "end": "2026-12-31T21:00:49+08:00",
+      "instruction_sha256": "a5424e4b342f0316a1545e9074b65d527edb7cf5d6256d8b959b01d2133cfc96",
+      "answer": {
+        "end_xy": [
+          101,
+          806
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "084051912004b0de9228c8c4285936da00f4e64d453aa1383ba84fa5fc409e5b",
+      "label": 268,
+      "anchor_xy": [
+        72,
+        681
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 41,
+        "z_last_inclusive": 64,
+        "z_stride": 1,
+        "crop_zero_based_half_open": {
+          "x": [
+            32,
+            1024
+          ],
+          "y": [
+            4,
+            996
+          ]
+        },
+        "rotation": "180 degrees in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[41+j,995-y,1023-x]",
+        "data_type": "uint8 grayscale, no resampling or intensity adjustment",
+        "mask": "255 iff train-labels[64,995-y,1023-x] == 268, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only."
+      },
+      "gt_mask_sha256": "dc461ef8872e51683d71e36b459a35740c456d42b0b781407e0ae2f8e947a5e6"
+    },
+    {
+      "start": "2026-12-31T21:00:02+08:00",
+      "end": "2026-12-31T21:17:35+08:00",
+      "instruction_sha256": "0ff1acca963943e42ad68060dce4e0fd5ed7621bd7855dd498d3b2e14ea9988e",
+      "answer": {
+        "end_xy": [
+          611,
+          16
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "ebacd63531f969d281aa02ffa27901be42f36e804a6d2f95548bdc77f9d72e3f",
+      "label": 362,
+      "anchor_xy": [
+        915,
+        212
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 10,
+        "z_last_inclusive": 33,
+        "z_stride": 1,
+        "crop_zero_based_half_open": {
+          "x": [
+            4,
+            996
+          ],
+          "y": [
+            32,
+            1024
+          ]
+        },
+        "rotation": "180 degrees in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[10+j, 1023-y, 995-x]",
+        "data_type": "uint8 grayscale, no resampling or intensity adjustment",
+        "mask": "255 iff train-labels[33, 1023-y, 995-x] == 362, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only."
+      },
+      "gt_mask_sha256": "b845154514e2b0183b3fc58f32846b1ae4efc417f2306d2f68db7c7977da593b"
+    },
+    {
+      "start": "2026-12-31T21:17:52+08:00",
+      "end": "2026-12-31T21:25:31+08:00",
+      "instruction_sha256": "9bc9c50ee357a77a3b4e33b467f626af5924058af2bef5ed3c7e86fd9dcf2f9a",
+      "answer": {
+        "end_xy": [
+          210,
+          58
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "7fa33b6f4f3022fb70a1ebf40da088f585adb871e546e7cda78c9f4520bfed6d",
+      "label": 227,
+      "anchor_xy": [
+        346,
+        65
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 41,
+        "z_last_inclusive": 18,
+        "z_stride": -1,
+        "crop_zero_based_half_open": {
+          "x": [
+            4,
+            996
+          ],
+          "y": [
+            32,
+            1024
+          ]
+        },
+        "rotation": "180 degrees in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[41-j, 1023-y, 995-x]",
+        "data_type": "uint8 grayscale, no resampling or intensity adjustment",
+        "mask": "255 iff train-labels[18, 1023-y, 995-x] == 227, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only."
+      },
+      "gt_mask_sha256": "b7ba6ee5b26c012a2c3d8c6be6b73959a31f70c88bc5a855a738b66f39cdee3d"
+    },
+    {
+      "start": "2026-12-31T21:25:47+08:00",
+      "end": "2026-12-31T21:37:11+08:00",
+      "instruction_sha256": "8cded71928d779774402df0e8011261a1254f7f417af4ab74ea2fe41b54a699c",
+      "answer": {
+        "end_xy": [
+          144,
+          242
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "799fccd3e4940a39a984285399494c26d3abfc49e44f9676aaa93a424c5e2b16",
+      "label": 13,
+      "anchor_xy": [
+        121,
+        143
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 69,
+        "z_last_inclusive": 88,
+        "z_stride": 1,
+        "crop_zero_based_half_open": {
+          "x": [
+            32,
+            1024
+          ],
+          "y": [
+            18,
+            1010
+          ]
+        },
+        "rotation": "180 degrees in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[69+j, 1009-y, 1023-x]",
+        "data_type": "uint8 grayscale, no resampling or intensity adjustment",
+        "mask": "255 iff train-labels[88, 1009-y, 1023-x] == 13, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only."
+      },
+      "gt_mask_sha256": "77c9c8ace9fa07e05309b60359f08b6dd3056610cb0a1be49464f0609d20ab47"
+    },
+    {
+      "start": "2026-12-31T21:37:24+08:00",
+      "end": "2026-12-31T21:43:21+08:00",
+      "instruction_sha256": "05c1304a5bfc907d0b8763915c511f396b318dde53bdfa59bce38434408f1ac9",
+      "answer": {
+        "end_xy": [
+          226,
+          306
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "a92bbd567e7d3bfad76b2e5629725251c1db118f7ef5567dc3aaf813a9248a8f",
+      "label": 146,
+      "anchor_xy": [
+        164,
+        399
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 0,
+        "z_last_inclusive": 23,
+        "z_stride": 1,
+        "crop_zero_based_half_open": {
+          "x": [
+            32,
+            1024
+          ],
+          "y": [
+            18,
+            1010
+          ]
+        },
+        "rotation": "180 degrees in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[0+j, 1009-y, 1023-x]",
+        "data_type": "uint8 grayscale, no resampling or intensity adjustment",
+        "mask": "255 iff train-labels[23, 1009-y, 1023-x] == 146, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only."
+      },
+      "gt_mask_sha256": "c6b75821500a073c016a34fdee8c5b9151bcd09597d6efd79311930088d09718"
+    },
+    {
+      "start": "2026-12-31T21:43:41+08:00",
+      "end": "2026-12-31T21:59:39+08:00",
+      "instruction_sha256": "e0020b374004941aa8961a7356e6131b165c8caead1d28da7282815a78e9cde7",
+      "answer": {
+        "end_xy": [
+          444,
+          321
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "d3baf2e109d6ecc592f94c267fda2cb5bf05fb9de408a741b88efefc2557f9b5",
+      "label": 108,
+      "anchor_xy": [
+        307,
+        233
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 64,
+        "z_last_inclusive": 87,
+        "z_stride": 1,
+        "rotation": "180 degrees in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[64+j, 1023-2*y, 1022-2*x]",
+        "data_type": "uint8 grayscale, no interpolation or intensity adjustment",
+        "mask": "255 iff train-labels[87, 1023-2*y, 1022-2*x] == 108, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only.",
+        "grid": "Full 1024 x 1024 plane sampled at odd rows and even columns, then rotated by 180 degrees. All retained intensities and labels are original samples."
+      },
+      "gt_mask_sha256": "eb1cd925dc8915a6a3c12f2e3b5c1fe75e35ad9e79d599089d22810e0f275a0f"
+    },
+    {
+      "start": "2026-12-31T21:59:57+08:00",
+      "end": "2026-12-31T22:17:42+08:00",
+      "instruction_sha256": "663ced29f410a0c06bc3dad4a07f2ec0dd69c5d540d2a4f81018879eb6c69045",
+      "answer": {
+        "end_xy": [
+          204,
+          490
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "fcd01cf62aba00a4b4a403f1b92aeb04f5d0059a073ead40b087698dc6c1b5ae",
+      "label": 167,
+      "anchor_xy": [
+        369,
+        403
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 92,
+        "z_last_inclusive": 69,
+        "z_stride": -1,
+        "rotation": "180 degrees in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[92-j, 1023-2*y, 1022-2*x]",
+        "data_type": "uint8 grayscale, no interpolation or intensity adjustment",
+        "mask": "255 iff train-labels[69, 1023-2*y, 1022-2*x] == 167, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only.",
+        "grid": "Full 1024 x 1024 plane sampled at odd rows and even columns, then rotated by 180 degrees. All retained intensities and labels are original samples."
+      },
+      "gt_mask_sha256": "323ae29a312e680d7587658af5692afe865c8c1160b7c85561e96e6ff78f1486"
+    },
+    {
+      "start": "2026-12-31T22:18:46+08:00",
+      "end": "2026-12-31T22:23:07+08:00",
+      "instruction_sha256": "cc9c6d9ee1fa6a04fb594cf9f1bfdb8546c13040213b5289ee1d4b4b70d98634",
+      "answer": {
+        "end_xy": [
+          237,
+          308
+        ]
+      },
+      "verifier": {
+        "reward": 1
+      },
+      "local_trace_sha256": "7c08ebc93c5b53c09df8666faba2aa45c1d7455502aa99bee9b4ae9a8bd6a835",
+      "label": 237,
+      "anchor_xy": [
+        410,
+        330
+      ],
+      "transform": {
+        "source_axes": "ZYX",
+        "source_shape": [
+          100,
+          1024,
+          1024
+        ],
+        "z_first": 72,
+        "z_last_inclusive": 49,
+        "z_stride": -1,
+        "rotation": "180 degrees in image coordinates for both arrays",
+        "output_to_source": "s_j[y,x] = train-input[72-j, 1022-2*y, 1023-2*x]",
+        "data_type": "uint8 grayscale, no interpolation or intensity adjustment",
+        "mask": "255 iff train-labels[49, 1022-2*y, 1023-2*x] == 237, else 0. No postprocessing.",
+        "expected": "Nearest integer pixel to the mask centroid, verified to be foreground. Illustrative only.",
+        "grid": "Full 1024 x 1024 plane sampled at even rows and odd columns, then rotated by 180 degrees. All retained intensities and labels are original samples."
+      },
+      "gt_mask_sha256": "022ef1cc59bd91742fa3536f3b7d77c90c440c340a91a4676833c726c1231d66"
+    }
+  ],
+  "completed_runs": 15,
+  "selection": "Distinct neurites screened adaptively. Results are descriptive for these exact runs and are not an unbiased pass rate.",
+  "score": 0,
+  "target": {
+    "local_label_id": 9,
+    "mask_pixels": 269,
+    "mask_sha256": "94e4a58483c4ee0e6d105b3b5e767bc2676599cb714b718f1262e10848280d0d"
+  },
+  "tool_notes": [
+    "One of 61 shell calls failed with an OpenBLAS memory allocation error (item_20). The solver repeated the same crop successfully in item_21. All other shell calls succeeded.",
+    "The host CLI reported a failed plugin marketplace refresh (item_28). This occurred outside the solver's commands. The solver used local files, Python and PowerShell for the task.",
+    "The CLI reported turn.completed. The solver noted uncertainty about the narrow connection in the early sections. The unmodified answer file was evaluated by tests/evaluate.py and checked independently against tests/gt_mask.png."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "task_id": "bio-neurite-tracing-001",
+  "date": "2026-12-31",
+  "harbor": "0.31.0",
+  "docker_engine": "29.5.3",
+  "harbor_results": {
+    "oracle": {
+      "reward": 1.0,
+      "started": "2026-12-31T14:27:53.674567Z",
+      "finished": "2026-12-31T14:28:02.911139Z",
+      "answer": {
+        "end_xy": [
+          644,
+          639
+        ]
+      }
+    },
+    "nop": {
+      "reward": 0.0,
+      "started": "2026-12-31T14:28:10.932305Z",
+      "finished": "2026-12-31T14:28:18.582923Z"
+    }
+  },
+  "v02_compliance_checker": "PASS",
+  "validate_tasks": {
+    "result": "PASS",
+    "warnings": 0,
+    "registry_frozen": 122,
+    "mode": "Target task in a temporary Linux Git snapshot under tasks/bio-neurite-tracing-001"
+  },
+  "official_robustness": {
+    "result": "PASS",
+    "docker_network": "none",
+    "probes": 9
+  },
+  "additional_checks": {
+    "negative_cases": 38,
+    "centroid": 1,
+    "boundary_probes": 12,
+    "source_comparison": "Every raw and mask pixel matched the training TIFFs. Regenerating the task data and evidence from the two ZIP members reproduced all output files byte for byte."
+  },
+  "checker_sha256": {
+    "v02_compliance_checker.py": "dd6dc6adcd1f457d0c45a403435f0f29c6775cb9799d8397bc9db68384312085",
+    "validate_tasks.py": "b4703e2e0b9c82e254f3eaaf3ea78872c8f7296aaf97b03f7c20530179bbc1ee",
+    "check_verifier_robustness.py": "788c9070b469ee7874ae10310ab56486026850f2a6239426e4c1ac400604fce2"
+  }
+}

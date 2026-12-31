@@ -1,0 +1,48 @@
+{
+  "platform": "Windows",
+  "python": "3.13.9",
+  "opencv": "4.10.0",
+  "numpy": "2.4.4",
+  "scipy": "1.16.3",
+  "results": {
+    "constant_xy": {
+      "end_xy": [
+        458,
+        644
+      ],
+      "reward": 0
+    },
+    "farneback": {
+      "end_xy": [
+        442,
+        656
+      ],
+      "reward": 0
+    },
+    "local_ncc": {
+      "end_xy": [
+        486,
+        491
+      ],
+      "reward": 0
+    },
+    "flood_3d": {
+      "end_xy": [
+        83,
+        926
+      ],
+      "reward": 0
+    },
+    "watershed_iou": {
+      "end_xy": [
+        863,
+        829
+      ],
+      "reward": 0
+    },
+    "flood_relaxed": {
+      "end_xy": null,
+      "reward": 0
+    }
+  }
+}

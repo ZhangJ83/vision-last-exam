@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-neurite-tracing-001"
+version = "1.0.0"
+description = "Follow one oblique neurite through serial electron micrographs of densely packed neuropil."
+keywords = ["connectomics", "serial sections", "electron microscopy", "neurite tracing"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+audio_removed = true
+image_count = 24
+image_resolution = "992x992"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.7142003"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+reward_rule = "One in-bounds integer pixel [x,y] in the anchor neurite's expert label on the last section earns 1. All other responses earn 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 2048
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

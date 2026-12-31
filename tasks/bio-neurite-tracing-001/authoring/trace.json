@@ -1,0 +1,652 @@
+{
+  "label": 9,
+  "anchor_xy": [
+    458,
+    644
+  ],
+  "drift_px": 188.81677440960877,
+  "sections": [
+    {
+      "file": "s_00.png",
+      "source_z": 31,
+      "area": 568,
+      "components": 1,
+      "path_area": 568,
+      "centroid_xy": [
+        457.75528169014086,
+        644.6707746478874
+      ],
+      "interior_xy": [
+        458,
+        644
+      ],
+      "inradius_px": 9.486832980505138,
+      "nonzero_labels": 220,
+      "marker_xy": [
+        458,
+        644
+      ]
+    },
+    {
+      "file": "s_01.png",
+      "source_z": 32,
+      "area": 1547,
+      "components": 2,
+      "path_area": 1077,
+      "centroid_xy": [
+        452.9452181987001,
+        644.6731662024141
+      ],
+      "interior_xy": [
+        440,
+        645
+      ],
+      "inradius_px": 11.180339887498949,
+      "nonzero_labels": 219,
+      "shared_pixels": 568,
+      "fraction_of_smaller": 1.0,
+      "shared_inradius": 9.486832980505138,
+      "full_shared_pixels": 568,
+      "full_fraction_of_smaller": 1.0,
+      "full_shared_inradius": 9.486832980505138,
+      "marker_xy": [
+        440,
+        645
+      ]
+    },
+    {
+      "file": "s_02.png",
+      "source_z": 33,
+      "area": 3161,
+      "components": 1,
+      "path_area": 3161,
+      "centroid_xy": [
+        491.98513128756724,
+        643.4865548876937
+      ],
+      "interior_xy": [
+        457,
+        644
+      ],
+      "inradius_px": 16.1245154965971,
+      "nonzero_labels": 215,
+      "shared_pixels": 1077,
+      "fraction_of_smaller": 1.0,
+      "shared_inradius": 11.180339887498949,
+      "full_shared_pixels": 1327,
+      "full_fraction_of_smaller": 0.8577892695539754,
+      "full_shared_inradius": 11.180339887498949,
+      "marker_xy": [
+        517,
+        640
+      ]
+    },
+    {
+      "file": "s_03.png",
+      "source_z": 34,
+      "area": 3195,
+      "components": 1,
+      "path_area": 3195,
+      "centroid_xy": [
+        494.4291079812207,
+        642.9953051643192
+      ],
+      "interior_xy": [
+        437,
+        644
+      ],
+      "inradius_px": 16.55294535724685,
+      "nonzero_labels": 214,
+      "shared_pixels": 2852,
+      "fraction_of_smaller": 0.9022461246440999,
+      "shared_inradius": 15.297058540778355,
+      "full_shared_pixels": 2852,
+      "full_fraction_of_smaller": 0.9022461246440999,
+      "full_shared_inradius": 15.297058540778355,
+      "marker_xy": [
+        580,
+        642
+      ]
+    },
+    {
+      "file": "s_04.png",
+      "source_z": 35,
+      "area": 3191,
+      "components": 2,
+      "path_area": 851,
+      "centroid_xy": [
+        595.8307873090482,
+        645.8907168037603
+      ],
+      "interior_xy": [
+        592,
+        645
+      ],
+      "inradius_px": 12.041594578792296,
+      "nonzero_labels": 212,
+      "shared_pixels": 495,
+      "fraction_of_smaller": 0.581668625146886,
+      "shared_inradius": 9.0,
+      "full_shared_pixels": 2423,
+      "full_fraction_of_smaller": 0.7593230962080852,
+      "full_shared_inradius": 16.55294535724685,
+      "marker_xy": [
+        592,
+        645
+      ]
+    },
+    {
+      "file": "s_05.png",
+      "source_z": 36,
+      "area": 3353,
+      "components": 2,
+      "path_area": 870,
+      "centroid_xy": [
+        598.9379310344827,
+        643.6413793103449
+      ],
+      "interior_xy": [
+        602,
+        644
+      ],
+      "inradius_px": 11.661903789690601,
+      "nonzero_labels": 212,
+      "shared_pixels": 716,
+      "fraction_of_smaller": 0.8413631022326674,
+      "shared_inradius": 9.848857801796104,
+      "full_shared_pixels": 2935,
+      "full_fraction_of_smaller": 0.9197743654026951,
+      "full_shared_inradius": 18.35755975068582,
+      "marker_xy": [
+        602,
+        644
+      ]
+    },
+    {
+      "file": "s_06.png",
+      "source_z": 37,
+      "area": 3526,
+      "components": 2,
+      "path_area": 815,
+      "centroid_xy": [
+        609.1779141104295,
+        643.2699386503067
+      ],
+      "interior_xy": [
+        613,
+        643
+      ],
+      "inradius_px": 12.0,
+      "nonzero_labels": 211,
+      "shared_pixels": 589,
+      "fraction_of_smaller": 0.7226993865030675,
+      "shared_inradius": 9.433981132056603,
+      "full_shared_pixels": 2958,
+      "full_fraction_of_smaller": 0.882195049209663,
+      "full_shared_inradius": 20.12461179749811,
+      "marker_xy": [
+        613,
+        643
+      ]
+    },
+    {
+      "file": "s_07.png",
+      "source_z": 38,
+      "area": 3568,
+      "components": 2,
+      "path_area": 805,
+      "centroid_xy": [
+        611.4037267080745,
+        642.072049689441
+      ],
+      "interior_xy": [
+        611,
+        642
+      ],
+      "inradius_px": 11.0,
+      "nonzero_labels": 212,
+      "shared_pixels": 719,
+      "fraction_of_smaller": 0.893167701863354,
+      "shared_inradius": 11.0,
+      "full_shared_pixels": 3114,
+      "full_fraction_of_smaller": 0.8831537152580828,
+      "full_shared_inradius": 21.0,
+      "marker_xy": [
+        611,
+        642
+      ]
+    },
+    {
+      "file": "s_08.png",
+      "source_z": 39,
+      "area": 3444,
+      "components": 2,
+      "path_area": 673,
+      "centroid_xy": [
+        613.7399702823179,
+        643.8246656760773
+      ],
+      "interior_xy": [
+        616,
+        645
+      ],
+      "inradius_px": 12.529964086141668,
+      "nonzero_labels": 213,
+      "shared_pixels": 611,
+      "fraction_of_smaller": 0.9078751857355126,
+      "shared_inradius": 11.0,
+      "full_shared_pixels": 3274,
+      "full_fraction_of_smaller": 0.9506387921022067,
+      "full_shared_inradius": 23.0,
+      "marker_xy": [
+        616,
+        645
+      ]
+    },
+    {
+      "file": "s_09.png",
+      "source_z": 40,
+      "area": 3303,
+      "components": 2,
+      "path_area": 544,
+      "centroid_xy": [
+        617.2316176470588,
+        644.2922794117648
+      ],
+      "interior_xy": [
+        618,
+        643
+      ],
+      "inradius_px": 11.0,
+      "nonzero_labels": 205,
+      "shared_pixels": 504,
+      "fraction_of_smaller": 0.9264705882352942,
+      "shared_inradius": 11.0,
+      "full_shared_pixels": 3079,
+      "full_fraction_of_smaller": 0.932182864062973,
+      "full_shared_inradius": 24.0,
+      "marker_xy": [
+        618,
+        643
+      ]
+    },
+    {
+      "file": "s_10.png",
+      "source_z": 41,
+      "area": 3219,
+      "components": 2,
+      "path_area": 574,
+      "centroid_xy": [
+        620.6655052264808,
+        645.1567944250871
+      ],
+      "interior_xy": [
+        622,
+        646
+      ],
+      "inradius_px": 12.0,
+      "nonzero_labels": 207,
+      "shared_pixels": 467,
+      "fraction_of_smaller": 0.8584558823529411,
+      "shared_inradius": 11.0,
+      "full_shared_pixels": 3010,
+      "full_fraction_of_smaller": 0.9350730040385212,
+      "full_shared_inradius": 24.041630560342615,
+      "marker_xy": [
+        622,
+        646
+      ]
+    },
+    {
+      "file": "s_11.png",
+      "source_z": 42,
+      "area": 3234,
+      "components": 2,
+      "path_area": 609,
+      "centroid_xy": [
+        622.4761904761905,
+        644.1412151067324
+      ],
+      "interior_xy": [
+        623,
+        645
+      ],
+      "inradius_px": 12.727922061357855,
+      "nonzero_labels": 206,
+      "shared_pixels": 537,
+      "fraction_of_smaller": 0.9355400696864111,
+      "shared_inradius": 11.661903789690601,
+      "full_shared_pixels": 3066,
+      "full_fraction_of_smaller": 0.9524697110904008,
+      "full_shared_inradius": 23.08679276123039,
+      "marker_xy": [
+        623,
+        645
+      ]
+    },
+    {
+      "file": "s_12.png",
+      "source_z": 43,
+      "area": 2882,
+      "components": 2,
+      "path_area": 508,
+      "centroid_xy": [
+        624.1574803149606,
+        643.0433070866142
+      ],
+      "interior_xy": [
+        624,
+        643
+      ],
+      "inradius_px": 11.0,
+      "nonzero_labels": 204,
+      "shared_pixels": 489,
+      "fraction_of_smaller": 0.9625984251968503,
+      "shared_inradius": 11.0,
+      "full_shared_pixels": 2844,
+      "full_fraction_of_smaller": 0.9868147120055517,
+      "full_shared_inradius": 22.80350850198276,
+      "marker_xy": [
+        624,
+        643
+      ]
+    },
+    {
+      "file": "s_13.png",
+      "source_z": 44,
+      "area": 2872,
+      "components": 2,
+      "path_area": 553,
+      "centroid_xy": [
+        624.994575045208,
+        644.2730560578661
+      ],
+      "interior_xy": [
+        627,
+        645
+      ],
+      "inradius_px": 11.313708498984761,
+      "nonzero_labels": 205,
+      "shared_pixels": 484,
+      "fraction_of_smaller": 0.952755905511811,
+      "shared_inradius": 10.770329614269007,
+      "full_shared_pixels": 2646,
+      "full_fraction_of_smaller": 0.9213091922005571,
+      "full_shared_inradius": 22.561028345356956,
+      "marker_xy": [
+        627,
+        645
+      ]
+    },
+    {
+      "file": "s_14.png",
+      "source_z": 45,
+      "area": 2449,
+      "components": 2,
+      "path_area": 581,
+      "centroid_xy": [
+        624.6764199655765,
+        645.23752151463
+      ],
+      "interior_xy": [
+        624,
+        645
+      ],
+      "inradius_px": 11.661903789690601,
+      "nonzero_labels": 205,
+      "shared_pixels": 501,
+      "fraction_of_smaller": 0.9059674502712477,
+      "shared_inradius": 10.770329614269007,
+      "full_shared_pixels": 2366,
+      "full_fraction_of_smaller": 0.9661086157615353,
+      "full_shared_inradius": 20.223748416156685,
+      "marker_xy": [
+        624,
+        645
+      ]
+    },
+    {
+      "file": "s_15.png",
+      "source_z": 46,
+      "area": 2120,
+      "components": 2,
+      "path_area": 592,
+      "centroid_xy": [
+        627.2381756756756,
+        642.8597972972973
+      ],
+      "interior_xy": [
+        625,
+        642
+      ],
+      "inradius_px": 11.40175425099138,
+      "nonzero_labels": 206,
+      "shared_pixels": 483,
+      "fraction_of_smaller": 0.8313253012048193,
+      "shared_inradius": 10.04987562112089,
+      "full_shared_pixels": 2004,
+      "full_fraction_of_smaller": 0.9452830188679245,
+      "full_shared_inradius": 19.4164878389476,
+      "marker_xy": [
+        625,
+        642
+      ]
+    },
+    {
+      "file": "s_16.png",
+      "source_z": 47,
+      "area": 1552,
+      "components": 2,
+      "path_area": 540,
+      "centroid_xy": [
+        628.1648148148148,
+        645.9203703703704
+      ],
+      "interior_xy": [
+        626,
+        645
+      ],
+      "inradius_px": 11.40175425099138,
+      "nonzero_labels": 208,
+      "shared_pixels": 466,
+      "fraction_of_smaller": 0.8629629629629629,
+      "shared_inradius": 10.0,
+      "full_shared_pixels": 1478,
+      "full_fraction_of_smaller": 0.9523195876288659,
+      "full_shared_inradius": 14.7648230602334,
+      "marker_xy": [
+        626,
+        645
+      ]
+    },
+    {
+      "file": "s_17.png",
+      "source_z": 48,
+      "area": 956,
+      "components": 2,
+      "path_area": 581,
+      "centroid_xy": [
+        629.3993115318417,
+        644.8829604130809
+      ],
+      "interior_xy": [
+        631,
+        645
+      ],
+      "inradius_px": 11.0,
+      "nonzero_labels": 209,
+      "shared_pixels": 499,
+      "fraction_of_smaller": 0.924074074074074,
+      "shared_inradius": 10.44030650891055,
+      "full_shared_pixels": 874,
+      "full_fraction_of_smaller": 0.9142259414225942,
+      "full_shared_inradius": 10.44030650891055,
+      "marker_xy": [
+        631,
+        645
+      ]
+    },
+    {
+      "file": "s_18.png",
+      "source_z": 49,
+      "area": 506,
+      "components": 1,
+      "path_area": 506,
+      "centroid_xy": [
+        629.5592885375494,
+        641.7450592885375
+      ],
+      "interior_xy": [
+        628,
+        642
+      ],
+      "inradius_px": 10.770329614269007,
+      "nonzero_labels": 208,
+      "shared_pixels": 433,
+      "fraction_of_smaller": 0.8557312252964426,
+      "shared_inradius": 9.848857801796104,
+      "full_shared_pixels": 433,
+      "full_fraction_of_smaller": 0.8557312252964426,
+      "full_shared_inradius": 9.848857801796104,
+      "marker_xy": [
+        628,
+        642
+      ]
+    },
+    {
+      "file": "s_19.png",
+      "source_z": 50,
+      "area": 468,
+      "components": 1,
+      "path_area": 468,
+      "centroid_xy": [
+        632.3739316239316,
+        642.2991452991453
+      ],
+      "interior_xy": [
+        635,
+        642
+      ],
+      "inradius_px": 10.295630140987,
+      "nonzero_labels": 208,
+      "shared_pixels": 423,
+      "fraction_of_smaller": 0.9038461538461539,
+      "shared_inradius": 9.848857801796104,
+      "full_shared_pixels": 423,
+      "full_fraction_of_smaller": 0.9038461538461539,
+      "full_shared_inradius": 9.848857801796104,
+      "marker_xy": [
+        635,
+        642
+      ]
+    },
+    {
+      "file": "s_20.png",
+      "source_z": 51,
+      "area": 295,
+      "components": 1,
+      "path_area": 295,
+      "centroid_xy": [
+        637.7254237288136,
+        638.9932203389831
+      ],
+      "interior_xy": [
+        638,
+        638
+      ],
+      "inradius_px": 7.615773105863909,
+      "nonzero_labels": 207,
+      "shared_pixels": 248,
+      "fraction_of_smaller": 0.8406779661016949,
+      "shared_inradius": 7.280109889280518,
+      "full_shared_pixels": 248,
+      "full_fraction_of_smaller": 0.8406779661016949,
+      "full_shared_inradius": 7.280109889280518,
+      "marker_xy": [
+        638,
+        638
+      ]
+    },
+    {
+      "file": "s_21.png",
+      "source_z": 52,
+      "area": 236,
+      "components": 1,
+      "path_area": 236,
+      "centroid_xy": [
+        642.0,
+        638.9703389830509
+      ],
+      "interior_xy": [
+        640,
+        639
+      ],
+      "inradius_px": 7.280109889280518,
+      "nonzero_labels": 207,
+      "shared_pixels": 196,
+      "fraction_of_smaller": 0.8305084745762712,
+      "shared_inradius": 7.280109889280518,
+      "full_shared_pixels": 196,
+      "full_fraction_of_smaller": 0.8305084745762712,
+      "full_shared_inradius": 7.280109889280518,
+      "marker_xy": [
+        640,
+        639
+      ]
+    },
+    {
+      "file": "s_22.png",
+      "source_z": 53,
+      "area": 223,
+      "components": 1,
+      "path_area": 223,
+      "centroid_xy": [
+        645.9506726457399,
+        640.8789237668161
+      ],
+      "interior_xy": [
+        645,
+        641
+      ],
+      "inradius_px": 7.280109889280518,
+      "nonzero_labels": 205,
+      "shared_pixels": 157,
+      "fraction_of_smaller": 0.7040358744394619,
+      "shared_inradius": 6.324555320336759,
+      "full_shared_pixels": 157,
+      "full_fraction_of_smaller": 0.7040358744394619,
+      "full_shared_inradius": 6.324555320336759,
+      "marker_xy": [
+        645,
+        641
+      ]
+    },
+    {
+      "file": "s_23.png",
+      "source_z": 54,
+      "area": 269,
+      "components": 1,
+      "path_area": 269,
+      "centroid_xy": [
+        646.4014869888476,
+        636.6468401486989
+      ],
+      "interior_xy": [
+        647,
+        637
+      ],
+      "inradius_px": 8.06225774829855,
+      "nonzero_labels": 205,
+      "shared_pixels": 171,
+      "fraction_of_smaller": 0.7668161434977578,
+      "shared_inradius": 6.0,
+      "full_shared_pixels": 171,
+      "full_fraction_of_smaller": 0.7668161434977578,
+      "full_shared_inradius": 6.0,
+      "marker_xy": [
+        647,
+        637
+      ]
+    }
+  ]
+}
